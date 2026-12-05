@@ -1,6 +1,6 @@
 jax[cuda]
 matplotlib
-numpy
+numpy>=1.22
 pyvista
 Rtree
 trimesh
