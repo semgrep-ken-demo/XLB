@@ -5,7 +5,7 @@ pyvista
 Rtree
 trimesh
 numpy-stl
-pydantic
+pydantic>=2.4.0
 nvtx
 pytest
 ruff
