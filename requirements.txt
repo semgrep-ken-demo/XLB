@@ -7,7 +7,7 @@ trimesh
 numpy-stl
 pydantic
 nvtx
-pytest
+pytest>=9.0.3
 ruff
 usd-core
 h5py
